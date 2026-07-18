@@ -1,0 +1,42 @@
+<!Doctype html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Formulário</title>
+
+        <style>
+            body {
+                font-family:'Times New Roman', Times, serif;
+                background-color: #800080;
+                color: black;
+                font-size: 50 px;
+
+            }
+
+            .form {
+
+                width: 300px;
+                padding: 30px;
+                margin: 100px auto;
+                background: rgba(255,255,255,0.35);
+                border-radius: 15px;
+                box-shadow:0 0 20px rgba(0,0,0,0.4);
+
+            }
+        </style>
+    </head>
+    <body>
+        <form class="form">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" placeholder="Nome" required><br><br>
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" placeholder="E-mail" required><br><br>
+            <label for="cpf">CPF:</label> 
+            <input type="number" id="cpf" name="cpf" placeholder="CPF" required><br><br>
+            <label for="telefone">Telefone:</label>
+            <input type="tel" id="telefone" name="telefone" placeholder="Telefone"required><br><br>
+            <textarea id="comentário" name="comentário" rows="4" cols="40" placeholder="Digite seu comentário" required></textarea><br><br>
+        </form>
+    </body>
+</html>
